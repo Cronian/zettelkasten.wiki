@@ -1,5 +1,6 @@
 # 기본 코드스타일
 - 구글 기본 코드스타일을 인텔리제이어 적용하여 사용
+- [Google JAVA code Style Guide Documentation](https://google.github.io/styleguide/javaguide.html)
 - [Google code style](https://github.com/google/styleguide/blob/gh-pages/intellij-java-google-style.xml)
 
 # 커밋 가이드
